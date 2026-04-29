@@ -55,10 +55,12 @@ Currently, I am in the process of transitioning from foundational knowledge into
 
 ## 💡 Areas of Interest
 
-* Building booking and management systems with structured data flow
-* Designing clean backend architecture and scalable systems
-* Understanding real-world application logic beyond basic CRUD operations
-* Developing consistent and maintainable codebases
+* Developing structured web applications with clear data flow
+* Improving backend logic and application design
+* Learning modern frontend approaches and component-based architecture
+* Exploring cross-platform mobile development
+* Writing clean, maintainable, and well-organized code
+
 
 ---
 
@@ -80,4 +82,3 @@ Currently working on improving repository structure, documentation, and consiste
 ## 📫 Connect
 
 * GitHub: https://github.com/Lordzyy43
-* (LinkedIn / Email can be added later)
